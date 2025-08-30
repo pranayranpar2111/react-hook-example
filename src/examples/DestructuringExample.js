@@ -1,7 +1,7 @@
 import React from "react";
 
 export default function DestructuringExample() {
-  const user = { name: "Pranay", age: 23, role: "Web Developer" };
+  const user = { name: "User test", age: 23, role: "Web Developer" };
 
   // Object Destructuring
   const { name, age } = user;

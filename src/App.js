@@ -28,9 +28,9 @@ function App() {
           <LifecycleExample />
           <DestructuringExample />
           <TemplateLiteralsExample />
-          <Card name="Pranay" age={23}/>
-          <Card name="Avani" age={22}/>
-          <Card name="Meet" age={21}/>
+          <Card name="User 1" age={23}/>
+          <Card name="User 2" age={22}/>
+          <Card name="User 3" age={21}/>
         </div>
       </AuthProvider>
     </Provider>
